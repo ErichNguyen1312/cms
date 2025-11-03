@@ -22,9 +22,9 @@ add_action('wp_enqueue_scripts', 'header_custom_enqueue_styles');
 function my_custom_comment_format($comment, $args, $depth)
 {
 ?>
-    <li <?php comment_class('comment-item mb-3'); ?> id="li-comment-<?php comment_ID(); ?>">
+<li <?php comment_class('comment-item mb-3'); ?> id="li-comment-<?php comment_ID(); ?>">
 
-        <?php
+  <?php
         // Thay vì viết HTML ở đây, chúng ta gọi file template part
         // WordPress sẽ tự động tìm file /template-parts/content-comment.php
         get_template_part('template-parts/content-comment', null, array(
@@ -34,7 +34,7 @@ function my_custom_comment_format($comment, $args, $depth)
         ));
         ?>
 
-    </li>
+</li>
 <?php
 }
 
