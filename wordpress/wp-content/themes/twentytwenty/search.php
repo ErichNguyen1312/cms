@@ -118,8 +118,8 @@
                     <i class="fa fa-search text-muted"></i>
                   </span>
                 </div>
-                <input type="search" class="form-control border-left-0" placeholder="Search topics or keywords"
-                  value="<?php echo get_search_query(); ?>" name="s">
+                <input type="search" class="form-control border-left-0" placeholder="Search topics or keywords" value=""
+                  name="s">
                 <div class="input-group-append">
                   <button class="btn btn-success px-4" type="submit">Search</button>
                 </div>

@@ -22,20 +22,26 @@ body.single {
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
 }
 
+.single-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.5rem;
+  position: relative;
+}
+
 .single-title {
-  font-size: 2.3rem;
+  font-size: var(--font-size-h1);
   font-weight: 700;
   color: #1d1d1f;
-  margin-bottom: 1.5rem;
   line-height: 1.3;
-  /* margin-right: 50px; */
-
+  flex-grow: 1;
+  margin: 0;
 }
 
 .single-date {
-  position: absolute;
-  right: 25px;
-  top: 25px;
+  position: static; /* Bỏ position absolute */
+  flex-shrink: 0; /* Không cho phép khối date bị co lại */
   width: 70px;
   height: 70px;
   border-radius: 50%;
@@ -60,7 +66,7 @@ body.single {
 }
 
 .single-content p {
-  font-size: 16px;
+  font-size: var(--font-size-base);
   margin-bottom: 1.2rem;
   color: #444;
 }
@@ -94,7 +100,7 @@ body.single {
 .sidebar-widget.categories-box h5 {
   font-weight: 700;
   color: #333;
-  font-size: 1.2rem;
+  font-size: var(--font-size-h5);
   margin-bottom: 18px;
   border-bottom: 3px solid #f2f2f2;
   padding-bottom: 5px;
@@ -149,8 +155,8 @@ body.single {
 
 .sidebar-widget.categories-box a {
   color: #007bff;
-  text-decoration: none;
-  font-size: 15px;
+  text-decoration: none; 
+  font-size: var(--font-size-base);
   font-weight: 500;
   transition: all 0.2s ease-in-out;
 }
@@ -175,19 +181,19 @@ body.single {
 }
 
 .date-block .day {
-  font-size: 18px;
+  font-size: var(--font-size-md);
   font-weight: 700;
   line-height: 1;
 }
 
 .date-block .month {
-  font-size: 13px;
+  font-size: var(--font-size-sm);
   opacity: 0.9;
   margin-top: 2px;
 }
 
 .date-block .year {
-  font-size: 13px;
+  font-size: var(--font-size-sm);
   font-weight: 600;
   color: #fff;
   opacity: 0.9;
@@ -204,7 +210,7 @@ body.single {
 
 .recent-link {
   color: #fff;
-  font-size: 15px;
+  font-size: var(--font-size-base);
   line-height: 1.5;
   text-decoration: none;
 }
@@ -244,8 +250,8 @@ body.single {
   text-align: center;
   width: 45px;
   line-height: 1.1;
-  font-weight: 600;
-  font-size: 14px;
+  font-weight: 600; 
+  font-size: var(--font-size-sm);
   color: #000;
   flex-shrink: 0;
   margin-right: 15px;
@@ -259,7 +265,7 @@ body.single {
 
 .post-title h5 {
   margin: 0;
-  font-size: 15px;
+  font-size: var(--font-size-base);
 }
 
 .post-title h5 a {
@@ -282,7 +288,7 @@ body.single {
 }
 
 #respond.custom-comment-form-card .comment-reply-title {
-  font-size: 1rem;
+  font-size: var(--font-size-md);
   font-weight: 600;
   color: #333;
   padding: 0.75rem 1.25rem;
@@ -320,7 +326,7 @@ body.single {
 
 /* ====== RESPONSIVE ====== */
 @media (max-width: 991px) {
-  .single-title { font-size: 1.8rem; }
+  .single-title { font-size: var(--font-size-h2); }
   .single-wrapper { padding: 25px; }
   .recent-news-box, .sidebar-widget { margin-bottom: 30px; }
 }
